@@ -65,8 +65,64 @@ footer{background:#10291c;color:#e9f2ec;padding:42px 22px 24px}.foot{max-width:1
 </div></div></section>
 <section class="soft" id="values"><div class="container"><div class="section-tag"><span class="en">WHAT GUIDES US</span><span class="hi">हमारे मूल सिद्धांत</span></div><h2 class="section-title"><span class="en">Our values</span><span class="hi">हमारे मूल्य</span></h2><div class="pillars">
 <div class="pillar">सेवा<small>Service</small></div><div class="pillar">सहयोग<small>Cooperation</small></div><div class="pillar">सम्मान<small>Respect</small></div><div class="pillar">ईमानदारी<small>Integrity</small></div><div class="pillar">समावेशिता<small>Inclusion</small></div><div class="pillar">जवाबदेही<small>Accountability</small></div><div class="pillar">अहिंसा<small>Non-violence</small></div><div class="pillar">गैर-राजनीतिकता<small>Non-partisanship</small></div>
-</div></div></section>
-<section id="join"><div class="container"><div class="join"><div><div class="section-tag" style="color:#ffbd7b"><span class="en">BE PART OF THE CHANGE</span><span class="hi">बदलाव का हिस्सा बनें</span></div><h2 class="section-title"><span class="en">Your time and effort can matter.</span><span class="hi">आपका समय और प्रयास मायने रखता है।</span></h2><p><span class="en">Interested in supporting community initiatives? Connect with NVCI to learn about upcoming activities and volunteer opportunities.</span><span class="hi">क्या आप सामुदायिक पहलों में सहयोग करना चाहते हैं? आगामी गतिविधियों और स्वयंसेवा के अवसरों की जानकारी के लिए NVCI से जुड़ें।</span></p></div><a class="btn" href="mailto:nvciofficial.in@gmail.com?subject=NVCI%20Volunteer%20Enquiry"><span class="en">Contact NVCI →</span><span class="hi">NVCI से संपर्क करें →</span></a></div><p class="notice"><span class="en">Note: This website introduces the initiative. Volunteer registration, membership approval, official identity cards and activity updates will be added after the relevant processes are set up. Participation does not imply government affiliation or recognition.</span><span class="hi">नोट: यह वेबसाइट पहल का परिचय देती है। स्वयंसेवक पंजीकरण, सदस्यता अनुमोदन, पहचान पत्र और गतिविधियों के अपडेट संबंधित व्यवस्थाएँ तैयार होने के बाद जोड़े जाएँगे। भागीदारी का अर्थ सरकारी संबद्धता या मान्यता नहीं है।</span></p></div></section>
+</div></div></
+  
+<section id="join">
+  <div class="container">
+    <div class="section-tag">JOIN OUR COMMUNITY</div>
+    <h2 class="section-title">
+      <span class="en">Become an NVCI Volunteer</span>
+      <span class="hi">NVCI स्वयंसेवक बनें</span>
+    </h2>
+    <p class="lead">
+      <span class="en">Be a part of positive change. Serve your community with NVCI.</span>
+      <span class="hi">सकारात्मक बदलाव का हिस्सा बनें। NVCI के साथ समाज की सेवा करें।</span>
+    </p>
+
+    <form id="volunteerForm" class="card">
+      <label>Full Name / पूरा नाम</label>
+      <input type="text" name="full_name" required placeholder="Enter your full name">
+
+      <label>Parent / Guardian Name</label>
+      <input type="text" name="guardian_name" required placeholder="Parent or guardian name">
+
+      <label>Mobile Number / मोबाइल नंबर</label>
+      <input type="tel" name="phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10 digit mobile number">
+
+      <label>Email (Optional)</label>
+      <input type="email" name="email" placeholder="Your email address">
+
+      <label>District / जिला</label>
+      <input type="text" name="district" required placeholder="Your district">
+
+      <label>Village / Area / गाँव</label>
+      <input type="text" name="area" required placeholder="Your village or area">
+
+      <label>Interested In / आपकी रुचि</label>
+      <select name="interest" required>
+        <option value="">Select your interest</option>
+        <option>Sports for a Drug-Free Youth</option>
+        <option>Education & Awareness</option>
+        <option>Cleanliness & Environment</option>
+        <option>Community Service</option>
+        <option>Disaster Relief Awareness</option>
+        <option>Other</option>
+      </select>
+
+      <p class="notice">
+        Membership is subject to review and approval.
+        Do not submit Aadhaar, bank details or passwords.
+        Applicants under 18 must have parent/guardian consent.
+      </p>
+
+      <button class="btn primary" type="submit">
+        Submit Application
+      </button>
+      <p id="volunteerMessage" class="notice"></p>
+    </form>
+  </div>
+</section>
+
 </main>
 <footer><div class="foot"><div><div style="font-size:24px;font-weight:900">NVCI</div><p><span class="en">Non-Political Volunteer Community Initiative. Serve • Support • Build • Together.</span><span class="hi">गैर-राजनीतिक स्वयंसेवी सामुदायिक पहल। सेवा • सहयोग • निर्माण • साथ मिलकर।</span></p></div><div class="footlinks"><a href="#about">About</a><a href="#mission">Mission</a><a href="#work">Our Work</a><a href="#join">Contact</a><a href="mailto:nvciofficial.in@gmail.com">Email</a></div></div><div class="copy">© <span id="year"></span> NVCI. <span class="en">Built around service, dignity and community.</span><span class="hi">सेवा, गरिमा और समुदाय की भावना के साथ।</span></div></footer>
 <script>
