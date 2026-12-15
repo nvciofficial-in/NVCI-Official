@@ -20,6 +20,76 @@ footer{background:#10291c;color:#e9f2ec;padding:42px 22px 24px}.foot{max-width:1
 [lang="hi"] .en{display:none}[lang="en"] .hi{display:none}
 @media(max-width:820px){.links{display:none;position:absolute;top:72px;left:12px;right:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;flex-direction:column;align-items:flex-start;box-shadow:0 15px 35px #00000012}.links.open{display:flex}.menu{display:inline-block}.hero-inner,.about-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-logo{max-width:480px;margin:auto}.cards{grid-template-columns:repeat(2,1fr)}.pillars{grid-template-columns:repeat(2,1fr)}.join{padding:30px;align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.cards{grid-template-columns:1fr}.nav{padding:9px 14px}.brand img{width:40px;height:40px}.brand{font-size:19px}.hero p{font-size:15px}section{padding:58px 17px}.hero{padding-left:17px;padding-right:17px}.join{padding:25px}}
+
+/* NVCI Volunteer Form */
+#volunteerForm {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e5eee8;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 50, 25, 0.06);
+}
+
+#volunteerForm label {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #183c2b;
+}
+
+#volunteerForm input,
+#volunteerForm select {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  border: 1px solid #d8e4dc;
+  border-radius: 10px;
+  background: #f9fcfa;
+  color: #183c2b;
+  font-size: 14px;
+  outline: none;
+}
+
+#volunteerForm input:focus,
+#volunteerForm select:focus {
+  border-color: #16834d;
+  box-shadow: 0 0 0 3px rgba(22, 131, 77, 0.10);
+  background: #ffffff;
+}
+
+#volunteerForm .notice {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #65736a;
+  margin: 12px 0;
+}
+
+#volunteerForm button {
+  width: 100%;
+  min-height: 48px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #volunteerForm {
+    padding: 18px;
+    gap: 8px;
+  }
+}
+
 </style>
 </head>
 <body>
